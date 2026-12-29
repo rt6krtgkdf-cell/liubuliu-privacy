@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>保修匣 (KeepProof) — 纯离线保修期、退货倒计时、本机小票 OCR 与维权/转卖 PDF 凭证库 iPhone App</title>
+  <meta name="description" content="热敏纸小票褪色找不到、错过退货期或保修过期？保修匣 (KeepProof) 是一款 100% 纯离线保修与购物凭证保险箱：支持相机/相册收录与 Apple Vision 本机离线小票 OCR 识别、退货期与保修到期本地提醒、一键导出售后理赔/二手转卖证明 PDF。可选 $4.99 / ¥22 一次性终身 Pro 买断。">
+  <link rel="canonical" href="https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/keepproof.html">
+  <meta property="og:title" content="保修匣 (KeepProof) — Offline Warranty, Return-Window &amp; On-Device Receipt OCR Vault">
+  <meta property="og:description" content="100% offline warranty tracker, return-window countdown, on-device Apple Vision receipt OCR vault, and Claim/Resale Proof PDF export. Zero cloud uploads, zero ads, one-time $4.99 / ¥22 Lifetime Pro.">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "保修匣 - 离线保修退货提醒与小票OCR凭证库 (KeepProof)",
+    "operatingSystem": "iOS 17.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/keepproof.html",
+    "downloadUrl": "https://apps.apple.com/app/id6853658842",
+    "sameAs": "https://apps.apple.com/app/id6853658842",
+    "author": { "@type": "Person", "name": "Hongchen Liu" },
+    "description": "100% offline warranty vault, return-window countdown, and on-device Apple Vision receipt OCR archive for iOS. Scan or attach receipts locally, get notified before return windows and warranties expire, and generate clean Claim/Resale Proof PDFs offline. Zero accounts, zero cloud uploads, optional one-time $4.99 / ¥22 Lifetime Pro buyout."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "保修匣 (KeepProof) 识别小票文字时，会把发票和购买记录上传到云端吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "绝不上传。保修匣调用 Apple Vision 本机离线文字识别引擎（On-Device OCR）提取纸质小票或发票截图中的日期、金额与商户信息，所有凭证照片与物品序列号均 100% 保存在您的 iPhone 本地沙盒内。" }
+      },
+      {
+        "@type": "Question",
+        "name": "售后理赔 / 二手转卖证明 PDF（Claim / Resale Proof PDF）包含什么内容？",
+        "acceptedAnswer": { "@type": "Answer", "text": "可在本地一键将物品名称、购买日期、实付金额、序列号、剩余保修期状态以及原始清晰小票照片整合成规范的 PDF 凭证文件，方便提交给商家/厂商售后审核，或在二手平台转卖闲置数码家电时向买家出示购买与在保证明。" }
+      },
+      {
+        "@type": "Question",
+        "name": "保修匣支持退货期和保修期分别提醒吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "支持。每件物品可独立跟踪退货窗口倒计时与保修到期日期，在截止前通过 iOS 系统本地通知提醒您及时处理退换货或预约官方延保/检修，离线状态同样有效。" }
+      },
+      {
+        "@type": "Question",
+        "name": "保修匣的付费方式是什么？有自动续费订阅吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "没有任何订阅。基础凭证建档与核心保修提醒可免费体验；可选透明的一次性 $4.99 / ¥22 终身 Pro 买断解锁无限物品归档、批量凭证管理与完整 Claim/Resale Proof PDF 导出，零广告、零连续包月。" }
+      }
+    ]
+  }
+  </script>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; background: #F4F6FA; color: #111827; line-height: 1.75; }
+    .wrap { max-width: 820px; margin: 32px auto 64px; padding: 0 20px; }
+    .back { display: inline-block; margin-bottom: 16px; color: #B45309; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .card { background: #fff; border: 1px solid #E4E9F2; border-radius: 22px; padding: 32px; box-shadow: 0 6px 20px rgba(17,24,39,0.04); }
+    .tag { display: inline-block; background: #FEF3C7; color: #B45309; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
+    h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.3; }
+    h2 { font-size: 20px; margin-top: 30px; border-bottom: 1.5px solid #E4E9F2; padding-bottom: 6px; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #B45309; }
+    .lead { color: #475569; font-size: 16px; margin-bottom: 20px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 18px 0 8px; }
+    .cta { display: inline-block; background: #B45309; color: #fff; padding: 12px 22px; border-radius: 12px; text-decoration: none; font-weight: 800; font-size: 15px; }
+    .cta-ghost { display: inline-block; background: #FFFBEB; color: #B45309; border: 1px solid #FDE68A; padding: 11px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 14px; }
+    .box { background: #F8FAFC; border: 1px solid #E4E9F2; border-radius: 14px; padding: 16px; }
+    .box h3 { margin: 0 0 6px; font-size: 16px; color: #B45309; }
+    .box p { margin: 0; font-size: 14px; color: #475569; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    th, td { border: 1px solid #E4E9F2; padding: 10px 12px; text-align: left; }
+    th { background: #F8FAFC; }
+    .ok { color: #15803D; font-weight: 700; }
+    .bad { color: #B91C1C; }
+    .privacy-box { background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 16px; padding: 20px 22px; margin-top: 16px; }
+    a { color: #B45309; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../apps.html">← 返回全部 23 款 Bole 纯离线 App</a>
+    <article class="card">
+      <span class="tag">iOS 17+ · 100% 纯离线 · 本机小票 OCR · $4.99 / ¥22 终身 Pro</span>
+      <h1>保修匣 (KeepProof) — 纯离线保修与退货期提醒、本机小票 OCR 与维权/转卖 PDF 凭证库</h1>
+      <p class="lead">家电数码坏了才发现热敏小票早就褪色、电子发票淹没在几千张相册截图里，或者白白错过 7 天/30 天退货窗口？《保修匣 (KeepProof)》将您的每一张收据、保修卡与序列号安全锁进 100% 离线本地凭证库，需要理赔或二手转卖时一键生成专业 PDF 证明。</p>
+      <div class="cta-row">
+        <a class="cta" href="https://apps.apple.com/app/id6853658842" target="_blank" rel="noopener">前往 App Store 下载《保修匣》</a>
+        <a class="cta-ghost" href="#privacy">阅读独立隐私声明 (Privacy Policy)</a>
+        <a class="cta-ghost" href="../apps.html">查看全部 23 款纯离线工具</a>
+      </div>
+
+      <h2>四大核心功能亮点</h2>
+      <div class="grid2">
+        <div class="box">
+          <h3>📷 本机离线小票 OCR 扫描建档</h3>
+          <p>直接用相机拍摄纸质收据/保修卡，或从相册导入已有电子发票截图；依托 Apple Vision 本机离线 OCR 自动识别关键购买信息，小票影像永不上传云端。</p>
+        </div>
+        <div class="box">
+          <h3>⏳ 退货期与保修期双轨本地提醒</h3>
+          <p>清晰追踪每件数码产品、家用电器、家具与高价值装备的退货截止倒计时与保修剩余天数，到期前提前触发系统本地通知，不再白花冤枉维修费。</p>
+        </div>
+        <div class="box">
+          <h3>📄 一键生成理赔 / 转卖证明 PDF</h3>
+          <p>本地离线合成整洁的 Claim / Resale Proof PDF 凭证包，汇总购买日期、价格、序列号、在保状态与清晰收据附图，售后报修或二手转卖更有说服力。</p>
+        </div>
+        <div class="box">
+          <h3>🔒 零云端、零订阅：$4.99 / ¥22 终身 Pro</h3>
+          <p>所有购物明细、家庭资产清单与小票照片完全留在您的 iPhone 本地；无账号、无广告，可选透明一次性 $4.99 / ¥22 终身 Pro 买断，告别年费凭证软件。</p>
+        </div>
+      </div>
+
+      <h2>为什么选择《保修匣 (KeepProof)》而不是云端票据 / 订阅制收纳 App？</h2>
+      <table>
+        <thead><tr><th>对比维度</th><th>保修匣 (KeepProof)</th><th>云端票据扫描 / 订阅制保修 App</th></tr></thead>
+        <tbody>
+          <tr><td>凭证隐私</td><td class="ok">100% 本地离线 + Apple Vision 端侧 OCR，零上传</td><td class="bad">上传含姓名地址的发票与收据至第三方云端</td></tr>
+          <tr><td>售后与转卖导出</td><td class="ok">一键本地生成结构化 Claim / Resale Proof PDF</td><td class="bad">仅存零散截图，导出带水印或需高价会员</td></tr>
+          <tr><td>付费模式</td><td class="ok">免费入门 + $4.99 / ¥22 一次性终身 Pro 买断</td><td class="bad">按月/按年持续收费，停付即锁死历史凭证</td></tr>
+          <tr><td>离线可用性</td><td class="ok">无网或专卖店信号弱时照常秒开凭证与 PDF</td><td class="bad">需联网加载云端图片，弱网打不开保修单</td></tr>
+        </tbody>
+      </table>
+
+      <h2>English Overview (For Global iOS Users)</h2>
+      <p><strong>KeepProof (保修匣)</strong> is a 100% offline warranty vault, return-window tracker, and on-device receipt OCR archive built in native SwiftUI. Never lose a faded thermal receipt, miss a retailer return deadline, or hunt through thousands of screenshots when an appliance or gadget needs service.</p>
+      <p>Scan paper receipts with your camera or attach photos from your library—on-device Apple Vision OCR extracts details locally without uploading a single byte. Receive local reminders before return windows and warranties expire, and export a clean <strong>Claim / Resale Proof PDF</strong> summarizing purchase date, price, serial number, warranty status, and receipt imagery whenever you file a warranty claim or resell gear second-hand. Zero accounts, zero ads, and an optional <strong>$4.99 / ¥22 one-time Lifetime Pro buyout</strong>.</p>
+
+      <h2 id="privacy">独立隐私声明 / Standalone Privacy Policy</h2>
+      <div class="privacy-box">
+        <p><strong>生效与更新日期 / Last Updated:</strong> 2026-12-29 &middot; <strong>Bundle ID:</strong> <code>com.hongchen.keepproof</code> &middot; <strong>App Store ID:</strong> <code>6853658842</code> &middot; <strong>Developer:</strong> Hongchen Liu (Bole Indie Apps)</p>
+
+        <h3>中文隐私声明</h3>
+        <ul>
+          <li><strong>100% 纯离线端侧处理</strong>：《保修匣 (KeepProof)》不设任何云端服务器，不包含任何第三方广告 SDK 或统计追踪 SDK。所有纸质小票扫描、Apple Vision 文字识别（OCR）及理赔/转卖 PDF 生成均在您的 iPhone 本机离线完成，您的发票、家庭购物记录与序列号绝不离开您的设备。</li>
+          <li><strong>零个人数据收集</strong>：无需注册或登录账号。我们不收集、不上传、不共享、不出售您的收据图像、OCR 识别文本、消费记录、位置信息或设备标识符。</li>
+          <li><strong>最小系统权限说明</strong>：
+            <ul>
+              <li><strong>相机权限</strong>：仅在您主动拍摄纸质小票、保修卡或物品铭牌时使用，照片仅保存于本机应用沙盒。</li>
+              <li><strong>相册权限</strong>：仅在您主动从系统相册选取已有购物凭证截图关联到保修记录时访问，绝不后台扫描您的相册。</li>
+              <li><strong>通知权限</strong>：仅在您开启退货期或保修到期提醒时，用于在设备本地准时发送提醒通知。</li>
+            </ul>
+          </li>
+          <li><strong>用户完全掌控的数据与导出</strong>：所有物品档案、凭证图片与偏好设置均存储在设备本地沙盒与 <code>UserDefaults</code> 中；导出的 Claim / Resale Proof PDF 仅在本地生成，并通过系统分享面板由您自主决定发送对象。您可随时删除任意记录或卸载应用彻底清除全部本地数据。</li>
+          <li><strong>一次性应用内购买</strong>：终身 Pro（$4.99 / ¥22）为 Apple StoreKit 2 处理的非消耗型一次性买断项目，绝无自动续费，开发者无法获取您的支付信息。</li>
+        </ul>
+
+        <h3>Privacy Policy (English)</h3>
+        <ul>
+          <li><strong>100% Offline &amp; On-Device OCR</strong>: KeepProof operates strictly on-device with zero remote servers, zero analytics SDKs, and zero ad networks. Receipt scanning, Apple Vision OCR text extraction, and Claim/Resale Proof PDF rendering happen completely locally—your receipts and purchase history never leave your iPhone.</li>
+          <li><strong>Zero Data Collection</strong>: No account is required. We do not collect, transmit, store remotely, sell, or share personal information, receipt photos, serial numbers, purchase amounts, or device identifiers.</li>
+          <li><strong>Minimal Permissions Used Only On Demand</strong>:
+            <ul>
+              <li><strong>Camera</strong>: Used solely when you scan paper receipts, warranty cards, or product serial labels; images remain stored locally on your device.</li>
+              <li><strong>Photo Library</strong>: Used solely when you choose existing receipt images to attach to warranty records offline.</li>
+              <li><strong>Notifications</strong>: Used solely to schedule local reminders on your device before return windows and warranties expire.</li>
+            </ul>
+          </li>
+          <li><strong>Local Storage &amp; User-Controlled PDF Export</strong>: All warranty entries, proof photos, and settings stay strictly in your device sandbox and <code>UserDefaults</code>. Claim/Resale Proof PDFs are generated offline and shared only when you explicitly use the iOS share sheet.</li>
+          <li><strong>One-Time In-App Purchase</strong>: KeepProof Lifetime Pro ($4.99 / ¥22) is a one-time non-consumable purchase handled exclusively by Apple via StoreKit 2. We never see your payment credentials.</li>
+        </ul>
+
+        <h3>联系与技术支持 / Support &amp; Contact</h3>
+        <p>如对《保修匣 (KeepProof)》的隐私保护、购买恢复或功能建议有任何疑问，请联系开发者邮箱：<a href="mailto:807074419@qq.com">807074419@qq.com</a>（通常 24 小时内回复）。</p>
+      </div>
+
+      <p style="margin-top:24px;font-size:13px;color:#64748B;">
+        <a href="../index.html">全站总隐私政策与技术支持</a> ·
+        <a href="../apps.html">浏览全部 23 款纯离线 App</a> ·
+        <a href="mailto:807074419@qq.com">807074419@qq.com</a>
+      </p>
+    </article>
+  </div>
+</body>
+</html>

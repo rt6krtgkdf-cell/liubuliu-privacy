@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>轻断食 (FastZero) — 纯离线零订阅 16:8 间歇性断食计时、饮水与体重记录 iPhone App</title>
+  <meta name="description" content="厌倦了动辄几百元包年订阅的断食软件？轻断食 (FastZero) 是一款 100% 纯离线、零订阅、无广告的原生 SwiftUI 16:8 间歇性断食计时器，集成每日饮水与体重趋势记录。可选 $4.99 / ¥22 一次性终身 Pro 买断。（日常生活方式记录工具，非医疗建议。）">
+  <link rel="canonical" href="https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/fastzero.html">
+  <meta property="og:title" content="轻断食 (FastZero) — Zero-Subscription Offline 16:8 Intermittent Fasting Timer &amp; Hydration Tracker">
+  <meta property="og:description" content="100% offline 16:8 intermittent fasting timer with hydration and weight trend tracking, zero accounts, zero ads, and a one-time $4.99 / ¥22 Lifetime Pro buyout. General wellness tool only, not medical advice.">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "轻断食 - 离线16:8断食计时与饮水记录 (FastZero)",
+    "operatingSystem": "iOS 17.0+",
+    "applicationCategory": "HealthApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/fastzero.html",
+    "downloadUrl": "https://apps.apple.com/app/id6853658788",
+    "sameAs": "https://apps.apple.com/app/id6853658788",
+    "author": { "@type": "Person", "name": "Hongchen Liu" },
+    "description": "100% offline, zero-subscription 16:8 intermittent fasting timer with hydration and weight logging for iOS. Built in native SwiftUI with local milestone reminders, zero accounts, zero ads, explicit non-medical wellness framing, and optional $4.99 / ¥22 one-time Lifetime Pro buyout."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "轻断食 (FastZero) 是医疗工具或减肥处方吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "不是。轻断食 (FastZero) 仅是一款日常生活方式与作息习惯记录工具，用于个人自主计时及记录饮水与体重变化，不提供任何医疗建议、医学诊断或疾病治疗方案。孕妇、哺乳期女性、未成年人、糖尿病患者、有进食障碍史或基础疾病者，在调整饮食节律前请务必咨询专业医生。" }
+      },
+      {
+        "@type": "Question",
+        "name": "轻断食 (FastZero) 会把我的体重和断食记录上传到云端吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "绝不上传。轻断食无需注册登录，不含任何第三方统计或广告 SDK，您的断食计时、饮水记录与体重日志 100% 仅保存在您本人的 iPhone 本地沙盒中，飞行模式也能完整使用。" }
+      },
+      {
+        "@type": "Question",
+        "name": "轻断食 (FastZero) 需要按月或按年连续订阅吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "完全不需要。核心 16:8 断食计时与基础日常记录可直接免费使用；如需解锁更多进阶断食方案、完整长期统计图表与数据导出，仅需透明的一次性 $4.99 / ¥22 终身 Pro 买断，零自动续费、零弹窗广告。" }
+      },
+      {
+        "@type": "Question",
+        "name": "断食达成和进食窗口提醒如何工作？",
+        "acceptedAnswer": { "@type": "Answer", "text": "开启系统通知权限后，轻断食会在您的断食目标达成、进食窗口即将关闭以及断食期间补水节点发送纯本地通知，全部在设备本机调度，不依赖任何远端推送服务器。" }
+      }
+    ]
+  }
+  </script>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; background: #F4F6FA; color: #111827; line-height: 1.75; }
+    .wrap { max-width: 820px; margin: 32px auto 64px; padding: 0 20px; }
+    .back { display: inline-block; margin-bottom: 16px; color: #047857; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .card { background: #fff; border: 1px solid #E4E9F2; border-radius: 22px; padding: 32px; box-shadow: 0 6px 20px rgba(17,24,39,0.04); }
+    .tag { display: inline-block; background: #D1FAE5; color: #047857; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
+    h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.3; }
+    h2 { font-size: 20px; margin-top: 30px; border-bottom: 1.5px solid #E4E9F2; padding-bottom: 6px; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #047857; }
+    .lead { color: #475569; font-size: 16px; margin-bottom: 20px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 18px 0 8px; }
+    .cta { display: inline-block; background: #047857; color: #fff; padding: 12px 22px; border-radius: 12px; text-decoration: none; font-weight: 800; font-size: 15px; }
+    .cta-ghost { display: inline-block; background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; padding: 11px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 14px; }
+    .box { background: #F8FAFC; border: 1px solid #E4E9F2; border-radius: 14px; padding: 16px; }
+    .box h3 { margin: 0 0 6px; font-size: 16px; color: #047857; }
+    .box p { margin: 0; font-size: 14px; color: #475569; }
+    .disclaimer { background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 14px; padding: 16px 18px; margin: 20px 0 8px; font-size: 14px; color: #78350F; }
+    .disclaimer strong { color: #92400E; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    th, td { border: 1px solid #E4E9F2; padding: 10px 12px; text-align: left; }
+    th { background: #F8FAFC; }
+    .ok { color: #15803D; font-weight: 700; }
+    .bad { color: #B91C1C; }
+    .privacy-box { background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 16px; padding: 20px 22px; margin-top: 16px; }
+    a { color: #047857; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../apps.html">← 返回全部 23 款 Bole 纯离线 App</a>
+    <article class="card">
+      <span class="tag">iOS 17+ · 100% 纯离线 · 零订阅零广告 · $4.99 / ¥22 终身 Pro</span>
+      <h1>轻断食 (FastZero) — 纯离线、告别高价包年的 16:8 间歇性断食计时与饮水体重记录</h1>
+      <p class="lead">只是想安静记录自己的 16:8 进食窗口、补水和体重变化，却被市面上各种高价订阅、强制注册与社交弹窗劝退？《轻断食 (FastZero)》回归纯粹计时本质：100% 本机离线运行、零账号零广告，一次买断安心用。</p>
+      <div class="cta-row">
+        <a class="cta" href="https://apps.apple.com/app/id6853658788" target="_blank" rel="noopener">前往 App Store 下载《轻断食》</a>
+        <a class="cta-ghost" href="#privacy">阅读独立隐私声明 (Privacy Policy)</a>
+        <a class="cta-ghost" href="../apps.html">查看全部 23 款纯离线工具</a>
+      </div>
+
+      <div class="disclaimer" id="wellness-disclaimer">
+        <strong>非医疗健康免责声明 / Non-Medical Wellness Disclaimer:</strong><br>
+        《轻断食 (FastZero)》仅用于个人日常生活方式计时、补水提醒与体重自记录，<strong>不构成任何医疗建议、临床诊断或治疗方案</strong>。孕妇、哺乳期女性、未满 18 周岁未成年人、低体重人群、糖尿病或代谢疾病患者、有进食障碍史或正在服药人群，在尝试任何间歇性断食安排前请务必先咨询执业医师。<br>
+        <em>FastZero is a general lifestyle and personal wellness timer only—it does <strong>not</strong> provide medical advice, diagnosis, or treatment. Intermittent fasting is not suitable for everyone (including pregnant or nursing individuals, minors, people with diabetes, a history of eating disorders, or underlying health conditions). Always consult a qualified healthcare professional before changing your eating schedule.</em>
+      </div>
+
+      <h2>四大核心体验</h2>
+      <div class="grid2">
+        <div class="box">
+          <h3>⏱️ 极简 16:8 与多节奏断食计时器</h3>
+          <p>一键开始或微调开始/结束时间，清晰呈现当前已断食时长、剩余目标倒计时与进食窗口节点，免去冗长问卷和注册流程，打开即用。</p>
+        </div>
+        <div class="box">
+          <h3>💧 断食期间饮水与每日体重记录</h3>
+          <p>内置轻量饮水打卡与每日体重日志，帮您在断食窗口保持充足补水并长期观察个人节律与趋势变化，所有记录仅存本机。</p>
+        </div>
+        <div class="box">
+          <h3>🔔 节点本地提醒，离线准时触发</h3>
+          <p>在断食目标达成、进食窗口即将关闭以及补水节点通过 iOS 本地通知轻声提醒，无需联网或云端账号即可稳定送达。</p>
+        </div>
+        <div class="box">
+          <h3>💎 告别订阅制：$4.99 / ¥22 终身 Pro</h3>
+          <p>核心 16:8 断食计时与基础日常记录免费开放；可选透明一次性终身 Pro 买断（$4.99 / ¥22）解锁自定义进阶计划、完整历史趋势与本地数据导出，绝无连续包月。</p>
+        </div>
+      </div>
+
+      <h2>为什么选择《轻断食 (FastZero)》而不是传统订阅制断食 App？</h2>
+      <table>
+        <thead><tr><th>对比维度</th><th>轻断食 (FastZero)</th><th>常见订阅制断食软件</th></tr></thead>
+        <tbody>
+          <tr><td>付费模式</td><td class="ok">免费基础计时 + $4.99 / ¥22 一次买断终身 Pro</td><td class="bad">高价按周/按年自动续费，退订路径隐蔽</td></tr>
+          <tr><td>账号与隐私</td><td class="ok">100% 纯离线本机存储，零账号、零健康数据上传</td><td class="bad">强制注册、收集体重与饮食画像并推送广告</td></tr>
+          <tr><td>界面体验</td><td class="ok">原生 SwiftUI 深色护眼界面，打开即开始计时</td><td class="bad">充斥冗长营销问卷、社区推销与开屏弹窗</td></tr>
+          <tr><td>定位透明</td><td class="ok">明确非医疗日常习惯记录工具，无夸大功效承诺</td><td class="bad">常伴随夸张燃脂承诺与焦虑营销</td></tr>
+        </tbody>
+      </table>
+
+      <h2>English Overview (For Global iOS Users)</h2>
+      <p><strong>FastZero (轻断食)</strong> is a calm, zero-subscription, 100% offline intermittent fasting timer paired with simple hydration and weight logging in native SwiftUI. No mandatory onboarding quiz, no account wall, and no monthly fee just to run a 16:8 clock.</p>
+      <p>Start and adjust fasting sessions in one tap, log daily water intake and weight trends privately on-device, and receive local notifications when your fasting target is reached, before your eating window closes, or for hydration nudges. Core 16:8 tracking works out of the box, with an optional <strong>$4.99 / ¥22 one-time Lifetime Pro buyout</strong> for extended plans, deeper local trends, and personal history export. <em>For general lifestyle and wellness self-tracking only; not medical advice.</em></p>
+
+      <h2 id="privacy">独立隐私声明 / Standalone Privacy Policy</h2>
+      <div class="privacy-box">
+        <p><strong>生效与更新日期 / Last Updated:</strong> 2026-12-29 &middot; <strong>Bundle ID:</strong> <code>com.hongchen.fastzero</code> &middot; <strong>App Store ID:</strong> <code>6853658788</code> &middot; <strong>Developer:</strong> Hongchen Liu (Bole Indie Apps)</p>
+
+        <h3>中文隐私声明</h3>
+        <ul>
+          <li><strong>100% 纯离线本地运行</strong>：《轻断食 (FastZero)》不设任何云端服务器，不集成第三方统计分析 SDK、广告 SDK 或社交追踪脚本。您的断食记录、饮水量与体重数据绝不会上传至任何服务器。</li>
+          <li><strong>零个人健康数据收集</strong>：无需注册或登录账号。我们不收集、不访问、不共享、不出售您的身高、体重、断食日志、位置信息或设备标识符。</li>
+          <li><strong>最小权限原则（仅本地通知）</strong>：仅在您主动开启提醒时请求系统「通知」权限（<code>UNUserNotificationCenter</code>），用于在本机触发断食达成、进食窗口关闭及补水提醒。</li>
+          <li><strong>本地存储与随时清理</strong>：全部计时记录、饮水与体重数据及偏好设置仅保存在设备本地沙盒与 <code>UserDefaults</code> 中；您可随时删除历史记录或通过卸载应用彻底清除所有本地数据。</li>
+          <li><strong>非医疗定位与一次性购买</strong>：本应用仅为个人日常生活方式与习惯记录工具，不提供医疗诊断或治疗建议。终身 Pro（$4.99 / ¥22）为 Apple StoreKit 2 处理的一次性非消耗型买断商品，无自动续费，开发者无法获取您的支付信息。</li>
+        </ul>
+
+        <h3>Privacy Policy (English)</h3>
+        <ul>
+          <li><strong>100% Offline &amp; Local-First</strong>: FastZero operates strictly on your iPhone with zero backend servers, zero third-party analytics SDKs, and zero ad networks. Your fasting sessions, water intake, and weight logs never leave your device.</li>
+          <li><strong>Zero Health Data Collection</strong>: No account is required. We do not collect, transmit, store remotely, sell, or share any personal or wellness information, device identifiers, or usage telemetry.</li>
+          <li><strong>Local Notifications Only</strong>: FastZero requests iOS Notification permission solely when you enable local reminders for fasting milestones, eating-window closing alerts, and hydration nudges.</li>
+          <li><strong>On-Device Data Ownership</strong>: All logs and preferences are stored locally in your device sandbox and <code>UserDefaults</code>. You can delete individual logs or remove all data at any time by uninstalling the app.</li>
+          <li><strong>Non-Medical Wellness Tool &amp; One-Time Pro</strong>: FastZero is for general wellness tracking only and is not a medical device or substitute for professional medical care. Optional Lifetime Pro ($4.99 / ¥22) is a one-time non-consumable purchase processed solely by Apple via StoreKit 2.</li>
+        </ul>
+
+        <h3>联系与技术支持 / Support &amp; Contact</h3>
+        <p>如对《轻断食 (FastZero)》的隐私保护、购买恢复或使用体验有任何疑问，请联系开发者邮箱：<a href="mailto:807074419@qq.com">807074419@qq.com</a>（通常 24 小时内回复）。</p>
+      </div>
+
+      <p style="margin-top:24px;font-size:13px;color:#64748B;">
+        <a href="../index.html">全站总隐私政策与技术支持</a> ·
+        <a href="../apps.html">浏览全部 23 款纯离线 App</a> ·
+        <a href="mailto:807074419@qq.com">807074419@qq.com</a>
+      </p>
+    </article>
+  </div>
+</body>
+</html>
