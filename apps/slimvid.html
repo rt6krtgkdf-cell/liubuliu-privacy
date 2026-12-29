@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>压一下 (SlimVid) — 纯离线本地硬件视频压缩与 GPS 定位隐私清洗 iPhone App</title>
+  <meta name="description" content="视频太大发不出去、发原片担心暴露拍摄定位？压一下 (SlimVid) 提供 3 档本地硬件加速视频瘦身与无元数据转码管线，一键彻底抹除 GPS 定位、设备型号与拍摄时间。100% 纯离线、零广告、零订阅、一次性买断终身 Pro。">
+  <link rel="canonical" href="https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/slimvid.html">
+  <meta property="og:title" content="压一下 (SlimVid) — Offline Hardware Video Compressor &amp; GPS Privacy Cleaner">
+  <meta property="og:description" content="100% offline on-device video compression with 3 hardware presets and complete GPS, device model, and timestamp metadata removal. Zero ads, zero subscriptions, one-time Lifetime Pro.">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "压一下 - 视频压缩与隐私去定位 (SlimVid)",
+    "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/slimvid.html",
+    "author": { "@type": "Person", "name": "Hongchen Liu" },
+    "description": "100% offline on-device hardware video compressor and metadata scrubber for iOS. Shrink videos with 3 presets (720p HEVC, 1080p HEVC, Custom Target MB), completely strip GPS coordinates, device model, software tags, and creation timestamps, unlock original deletion only after saving, with zero network access, zero ads, and one-time Lifetime Pro."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "压一下 (SlimVid) 压缩视频时会把我的视频上传到云端服务器吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "绝不上传。压一下全程调用 iPhone 本地 Apple 硬件编解码器（HEVC / H.264）离线完成视频体检、压缩与隐私清洗，不含任何统计 SDK、广告框架或文件上传接口，飞行模式下同样可用。" }
+      },
+      {
+        "@type": "Question",
+        "name": "压一下能清除哪些视频隐私元数据？",
+        "acceptedAnswer": { "@type": "Answer", "text": "开启隐私清洗后，压一下通过无元数据本地转码管线重写干净的视频封装，彻底抹除 GPS 经纬度坐标、拍摄设备型号、系统/软件标识以及原始拍摄时间戳。" }
+      },
+      {
+        "@type": "Question",
+        "name": "压缩后删除原视频安全吗？会不会误删？",
+        "acceptedAnswer": { "@type": "Answer", "text": "非常安全。压一下内置防误删保护：必须先将压缩后的新视频成功保存到系统相册，才会解锁「删除原片释放空间」按钮；删除时还需经过 App 内二次确认与 iOS 系统相册弹窗双重放行，原片进入「最近删除」并保留 30 天可找回。" }
+      },
+      {
+        "@type": "Question",
+        "name": "压一下是连续包月订阅制的吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "不是。压一下每日免费开放单条本地视频压缩体验；如需无限批量队列压缩、自定义目标体积（MB）及一键清除 GPS 与设备隐私，仅需透明的一次性终身 Pro 买断，绝无自动续费和开屏广告。" }
+      }
+    ]
+  }
+  </script>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; background: #F4F6FA; color: #111827; line-height: 1.75; }
+    .wrap { max-width: 820px; margin: 32px auto 64px; padding: 0 20px; }
+    .back { display: inline-block; margin-bottom: 16px; color: #0F766E; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .card { background: #fff; border: 1px solid #E4E9F2; border-radius: 22px; padding: 32px; box-shadow: 0 6px 20px rgba(17,24,39,0.04); }
+    .tag { display: inline-block; background: #CCFBF1; color: #0F766E; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
+    h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.3; }
+    h2 { font-size: 20px; margin-top: 30px; border-bottom: 1.5px solid #E4E9F2; padding-bottom: 6px; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #0F766E; }
+    .lead { color: #475569; font-size: 16px; margin-bottom: 20px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 18px 0 8px; }
+    .cta { display: inline-block; background: #0F766E; color: #fff; padding: 12px 22px; border-radius: 12px; text-decoration: none; font-weight: 800; font-size: 15px; }
+    .cta-ghost { display: inline-block; background: #F0FDFA; color: #0F766E; border: 1px solid #99F6E4; padding: 11px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 14px; }
+    .box { background: #F8FAFC; border: 1px solid #E4E9F2; border-radius: 14px; padding: 16px; }
+    .box h3 { margin: 0 0 6px; font-size: 16px; color: #0F766E; }
+    .box p { margin: 0; font-size: 14px; color: #475569; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    th, td { border: 1px solid #E4E9F2; padding: 10px 12px; text-align: left; }
+    th { background: #F8FAFC; }
+    .ok { color: #15803D; font-weight: 700; }
+    .bad { color: #B91C1C; }
+    .privacy-box { background: #F0FDFA; border: 1px solid #99F6E4; border-radius: 16px; padding: 20px 22px; margin-top: 16px; }
+    a { color: #0F766E; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../apps.html">← 返回全部 20 款 Bole 纯离线 App</a>
+    <article class="card">
+      <span class="tag">iOS 17+ · 100% 本地硬件离线 · 零广告零订阅 · 一次性买断 Pro</span>
+      <h1>压一下 (SlimVid) — 纯离线本地硬件视频瘦身与 GPS 定位隐私清洗</h1>
+      <p class="lead">相册 4K 视频动辄几百 MB 发不出去？直接分享原片又怕泄露家里/公司的 GPS 坐标与手机型号？《压一下 (SlimVid)》调用本机硬件编解码器极速瘦身，并一键彻底剥离 GPS 定位、机型与拍摄时间，全程零联网、绝不上传云端。</p>
+      <div class="cta-row">
+        <a class="cta" href="#privacy">阅读独立隐私声明 (Privacy Policy)</a>
+        <a class="cta-ghost" href="../apps.html">查看全部 20 款纯离线工具</a>
+      </div>
+
+      <h2>四大实装核心能力</h2>
+      <div class="grid2">
+        <div class="box">
+          <h3>⚡️ 3 档本地硬件加速压缩</h3>
+          <p>提供「分享小体积 (720p HEVC)」「均衡省空间 (1080p HEVC，体积直降约 60%–80%)」与「自定义目标体积 (5–300 MB 智能估算码率)」，自动回退兼容 H.264。</p>
+        </div>
+        <div class="box">
+          <h3>🛡️ 彻底抹除 GPS 与设备隐私</h3>
+          <p>导入即自动体检隐藏 GPS 与机型标签；开启清洗后经无元数据本地转码管线重写封装，彻底移除经纬度坐标、拍摄机型、软件标识与拍摄时间。</p>
+        </div>
+        <div class="box">
+          <h3>🔒 先存新片才解锁删原片</h3>
+          <p>强制「先保存到相册 → 再解锁删除原片」防误删链路，删除原片需经 App 内确认 + iOS 系统弹窗双重放行，30 天内可在「最近删除」找回。</p>
+        </div>
+        <div class="box">
+          <h3>🧹 零残留自动清理缓存</h3>
+          <p>会话结束与启动时自动回收孤立临时导出文件，并支持在设置页一键手动清理缓存与查看累计释放空间记录。</p>
+        </div>
+      </div>
+
+      <h2>为什么选择《压一下》而不是订阅制或在线压缩工具？</h2>
+      <table>
+        <thead><tr><th>对比维度</th><th>压一下 (SlimVid)</th><th>在线压缩网站 / 订阅制压缩 App</th></tr></thead>
+        <tbody>
+          <tr><td>视频隐私</td><td class="ok">100% 本地硬件离线，零上传、飞行模式可用</td><td class="bad">上传个人视频至云端服务器，存在泄露风险</td></tr>
+          <tr><td>元数据清洗</td><td class="ok">自动体检并彻底抹除 GPS、机型与拍摄时间</td><td class="bad">保留原片 GPS 定位或无法验证是否清理</td></tr>
+          <tr><td>付费模式</td><td class="ok">每日免费体验 + 一次性终身买断 Pro，零订阅</td><td class="bad">每周/每月高价自动续费 + 强制看开屏广告</td></tr>
+          <tr><td>防误删保护</td><td class="ok">先存新片再解锁删原片 + 系统双重确认</td><td class="bad">直接覆盖或缺乏保存前置校验</td></tr>
+        </tbody>
+      </table>
+
+      <h2>English Overview (For Global iOS Users)</h2>
+      <p><strong>SlimVid (压一下)</strong> is a 100% offline, hardware-accelerated iOS video compressor and privacy metadata cleaner built in native SwiftUI. Pick videos directly from Photos to audit file size, codec, and hidden GPS/device tags, then shrink them locally using three presets—<strong>Share Compact (720p HEVC)</strong>, <strong>Balanced Saver (1080p HEVC)</strong>, or <strong>Custom Target Size (MB)</strong>.</p>
+      <p>When privacy scrubbing is enabled, SlimVid re-encodes a clean media container stripped of GPS coordinates, camera model, software tags, and creation timestamps. To prevent accidental loss, deleting an original video is strictly unlocked only after the compressed copy is saved to Photos and passes both in-app and iOS system confirmations. Temporary export files are purged automatically. No accounts, no tracking, no ads, and one-time Lifetime Pro buyout instead of recurring subscriptions.</p>
+
+      <h2 id="privacy">独立隐私声明 / Standalone Privacy Policy</h2>
+      <div class="privacy-box">
+        <p><strong>生效与更新日期 / Last Updated:</strong> 2026-12-29 &middot; <strong>Bundle ID:</strong> <code>com.hongchen.slimvid</code> &middot; <strong>Developer:</strong> Hongchen Liu (Bole Indie Apps)</p>
+
+        <h3>中文隐私声明</h3>
+        <ul>
+          <li><strong>100% 纯离线零联网</strong>：《压一下 (SlimVid)》不设任何后端服务器，不包含任何第三方统计分析 SDK、广告 SDK 或文件上传接口。所有视频读取、体检、硬件转码与隐私元数据剥离均在您的设备本地完成，视频永远不会离开您的设备。</li>
+          <li><strong>零个人数据收集</strong>：无需注册或登录账号。我们不收集、不存储、不共享、不出售您的视频文件、相册内容、地理位置、设备标识符或任何个人身份信息。</li>
+          <li><strong>最小权限与双重防误删</strong>：仅在您主动选取、保存或删除原视频时请求系统「照片」权限；删除原片必须先完成新片保存，并经过 App 内确认与 iOS 系统确认框双重授权，删除后保留在系统「最近删除」30 天。</li>
+          <li><strong>本地数据与临时缓存</strong>：仅在设备本地 <code>UserDefaults</code> 中保存您的累计省空间统计与偏好设置；临时转码文件会在会话结束与启动时自动清理，您也可在「设置」中随时手动清空缓存或重置记录。</li>
+          <li><strong>一次性应用内购买</strong>：Pro 终身买断与恢复购买完全由 Apple App Store（StoreKit 2）安全处理，开发者无法获取您的支付信息。</li>
+        </ul>
+
+        <h3>Privacy Policy (English)</h3>
+        <ul>
+          <li><strong>100% Offline &amp; Zero Uploads</strong>: SlimVid operates strictly on-device using Apple hardware encoders (AVFoundation). It embeds zero analytics SDKs, zero ad networks, and zero remote upload endpoints—your videos never leave your device.</li>
+          <li><strong>No Data Collection</strong>: No account is required. We do not collect, transmit, sell, or share personal information, video content, location data, device identifiers, or usage telemetry.</li>
+          <li><strong>Photos Permission &amp; Safe Deletion</strong>: Photo Library access is used solely when you select videos, save compressed copies, or explicitly choose to move an original video to iOS Photos' Recently Deleted album (unlocked only after saving the new file and confirmed by iOS).</li>
+          <li><strong>Local Preferences &amp; Cache Hygiene</strong>: Cumulative space-saved counters and app preferences are stored locally in <code>UserDefaults</code>. Temporary import/export files are cleaned up automatically and can also be purged anytime in Settings.</li>
+          <li><strong>One-Time In-App Purchase</strong>: SlimVid Pro is a one-time non-consumable purchase processed solely by Apple via StoreKit. We have no access to your payment details.</li>
+        </ul>
+
+        <h3>联系与技术支持 / Support &amp; Contact</h3>
+        <p>如对《压一下 (SlimVid)》的隐私保护、购买恢复或使用体验有任何疑问，请联系开发者邮箱：<a href="mailto:807074419@qq.com">807074419@qq.com</a>（通常 24 小时内回复）。</p>
+      </div>
+
+      <p style="margin-top:24px;font-size:13px;color:#64748B;">
+        <a href="../index.html">全站总隐私政策与技术支持</a> ·
+        <a href="../apps.html">浏览全部 20 款纯离线 App</a> ·
+        <a href="mailto:807074419@qq.com">807074419@qq.com</a>
+      </p>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,24 +1,27 @@
 # Bole Indie Apps (Developer: Hongchen Liu)
 
-> A portfolio of 19 native SwiftUI iOS utility, health, education, and productivity apps built with a strict local-first philosophy: 100% offline on-device processing, zero user accounts, zero tracking or ads, and one-time Lifetime Pro buyouts instead of recurring subscriptions.
+> A portfolio of 20 native SwiftUI iOS utility, health, education, and productivity apps built with a strict local-first philosophy: 100% offline on-device processing, zero user accounts, zero tracking or ads, and one-time Lifetime Pro buyouts instead of recurring subscriptions.
 
 - Portfolio Directory: https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps.html
 - Privacy Policy & Technical Support: https://rt6krtgkdf-cell.github.io/liubuliu-privacy/
+- SlimVid Dedicated Guide & Offline Privacy Policy: https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/slimvid.html
 - PromptQuest Dedicated Children's Privacy Policy: https://rt6krtgkdf-cell.github.io/liubuliu-privacy/promptquest.html
 - Support Email: 807074419@qq.com
 - Sitemap: https://rt6krtgkdf-cell.github.io/liubuliu-privacy/sitemap.xml
 
 ## Flagship Deep-Dive Pages (SEO & GEO Guides)
 
+- [压一下 (SlimVid) — Offline Hardware Video Compressor & GPS Privacy Cleaner](https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/slimvid.html): 100% offline on-device video compression with 3 hardware presets (720p HEVC, 1080p HEVC, Custom Target MB) plus clean metadata-free re-encoding to strip GPS coordinates, device model, software tags, and creation timestamps. Safe original deletion (unlocked only after saving), auto temporary cache cleanup, zero ads, one-time Lifetime Pro.
 - [留不留 (SwipeKeep) — Offline iPhone Photo Cleaner & Duplicate Finder](https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/liubuliu.html): Swipe-to-clean iPhone photo library organizer, similar/burst photo deduplicator, screenshot & large video cleaner. 100% local on-device Vision/Photos processing, no cloud upload, no recurring subscription. App Store: https://apps.apple.com/app/id6841478818 (China ICP: 津ICP备2026016244号-2A)
 - [AI 造物营 (PromptQuest) — Offline AI Literacy & Prompt Lab for Kids Ages 8–14](https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/promptquest.html): Interactive AI literacy learning app for kids ages 8–14 featuring local micro-labs (tokenization, temperature wheel, offline doodle classifier), 60-second AI error clinic, prompt lab, and creative workshop. Zero ads, zero IAP, zero external LLM uploads, double-step Parental Gate. App Store: https://apps.apple.com/app/id6852767882
 - [轻练 (SetPulse) — Lock Screen & Dynamic Island Workout Rest & HIIT Timer](https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/setpulse.html): Zero-clutter strength training rest timer and HIIT/Tabata interval loop built around iOS Live Activities on the Lock Screen and Dynamic Island. 100% offline, one-time unlock. App Store: https://apps.apple.com/app/id6841653392 (China ICP: 津ICP备2026016244号-3A)
 - [按时 (DoseDay) — Offline Pill, Supplement & Hydration Reminder](https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/doseday.html): Private medication, vitamin/supplement, and water intake reminder with stock-low alerts, interactive widgets, and missed-dose tracking. 100% local storage with one-time Lifetime Pro unlock. App Store: https://apps.apple.com/app/id6841646348
 - [耳鸣舱 (HushTone) — Notched Sound Therapy & Tinnitus Relief White Noise](https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/hushtone.html): Acoustic notched sound therapy (tailor-made notch filtering around tinnitus frequency), white/pink/brown noise masking, and offline sleep timer. No login, no subscription trap. App Store: https://apps.apple.com/app/id6843585695
 
-## Full 19-App iOS Portfolio
+## Full 20-App iOS Portfolio
 
 ### Photo, Document & Focus Utilities
+- **压一下 - 视频压缩与隐私去定位 (SlimVid)** (`com.hongchen.slimvid`) — On-device hardware video compressor (720p HEVC, 1080p HEVC, Custom Target MB) and GPS/device/timestamp metadata scrubber with save-before-delete safeguard and auto cache cleanup. Guide & Privacy: https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/slimvid.html
 - **留不留 - 相册清理与相似照片瘦身 (SwipeKeep)** (`com.hongchen.liubuliu`) — Swipe photo organizer, similar/blurry photo cleanup, large video finder, offline privacy. App Store: https://apps.apple.com/app/id6841478818 | Guide: https://rt6krtgkdf-cell.github.io/liubuliu-privacy/apps/liubuliu.html
 - **简扫 - 离线文档扫描与PDF工具 (CleanScan)** (`com.hongchen.cleanscan`) — On-device document scanner, Apple Vision offline OCR, PDF merge, sign, and encryption with zero cloud uploads. App Store: https://apps.apple.com/app/id6841556962
 - **停一下 - 专注锁机与防刷短视频 (PauseNow)** (`com.hongchen.pausenow`) — Mindful pause screen and focus timer to break mindless short-video scrolling locally. App Store: https://apps.apple.com/app/id6841872413
