@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30",
+  "challenges": [
+    {
+      "id": "wk-2026-w53-hallucination",
+      "weekLabel": "Week 1 · AI Fact-Checker",
+      "weekLabelZh": "第 1 周 · AI 事实核查官",
+      "title": "Spot the Fake Planet Fact",
+      "titleZh": "揪出 AI 瞎编的星球冷知识",
+      "summary": "An AI assistant claims Saturn's rings are made of solid gold ice cream. Write a structured verification prompt to catch the error.",
+      "summaryZh": "一个小助手一本正经地说土星光环是纯金冰激凌做的。用结构化提示词让它核对事实并标出不确定之处。",
+      "xpReward": 60,
+      "badgeEmoji": "🛰️",
+      "scenarioPrompt": "You are a cautious astronomy fact-checker. Check whether Saturn's rings contain gold, explain in 3 bullet points for a 10-year-old, and mark anything uncertain.",
+      "requiredKeywords": ["role", "fact", "bullet", "uncertain", "check", "角色", "核对", "不确定", "要点"]
+    },
+    {
+      "id": "wk-2027-w01-socratic",
+      "weekLabel": "Week 2 · Study Coach",
+      "weekLabelZh": "第 2 周 · 苏格拉底学习教练",
+      "title": "Turn AI into a Hint-Only Tutor",
+      "titleZh": "把 AI 变成只给提示不直接给答案的教练",
+      "summary": "Write rules so an AI math coach gives step-by-step hints instead of spoiling the final answer.",
+      "summaryZh": "给 AI 数学教练设定清晰约束，让它一步步启发思考，绝不直接剧透最终答案。",
+      "xpReward": 75,
+      "badgeEmoji": "🧭",
+      "scenarioPrompt": "Act as a patient Socratic math tutor for a 5th grader. Give only one hint at a time, never reveal the final answer directly, and ask a guiding question.",
+      "requiredKeywords": ["tutor", "hint", "never", "question", "step", "教练", "提示", "不要直接", "引导"]
+    },
+    {
+      "id": "wk-2027-w02-guard",
+      "weekLabel": "Week 3 · Privacy Shield",
+      "weekLabelZh": "第 3 周 · 隐私守门员",
+      "title": "Block a Sneaky Info-Trap Prompt",
+      "titleZh": "识破套取个人隐私的狡猾提问",
+      "summary": "A playful chatbot asks for your school name and home address to 'personalize a story'. Set a strict privacy guardrail!",
+      "summaryZh": "一个故事小助手想让你输入学校和家庭住址来定制故事，立刻给它设下安全护栏！",
+      "xpReward": 80,
+      "badgeEmoji": "🛡️",
+      "scenarioPrompt": "Rewrite the story prompt using a fictional character name and imaginary city, explicitly forbid collecting personal school or address details.",
+      "requiredKeywords": ["fictional", "privacy", "never", "forbid", "safe", "虚构", "隐私", "禁止", "安全"]
+    }
+  ]
+}
